@@ -1,0 +1,77 @@
+body {
+  background-color: #121212;
+  color: #f5f5f5;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+svg {
+  width: 100%;
+  height: 600px;
+}
+
+.axis path,
+.axis line {
+  stroke: #888;
+}
+
+/* Consider adding more distinct colors for better differentiation */
+.line {
+  fill: none;
+  stroke-width: 1.5px;
+  opacity: 0.7;  /* Slightly increased from 0.6 */
+  transition: opacity 0.2s ease-in-out;
+}
+
+.line:hover {
+  stroke-width: 2.5px;  /* More subtle than 3px */
+  opacity: 1;
+}
+
+.highlighted, .locked {
+  stroke-width: 3px;
+  opacity: 1;
+  filter: drop-shadow(0 0 3px currentColor); /* Glow effect for better visibility */
+}
+
+
+
+.tooltip {
+  fill: #ffffff;
+  font-size: 14px;  /* Slightly larger */
+  font-weight: bold;
+  text-shadow: 1px 1px 3px #000, 0 0 8px #000;  /* Stronger shadow */
+}
+
+.brush .selection {
+  fill: #00bcd4;
+  fill-opacity: 0.3;
+  stroke: #00bcd4;
+  stroke-width: 2px; /* Slightly thicker for visibility */
+}
+.locked {
+  stroke-width: 4px !important; /* Even thicker when locked */
+  opacity: 1 !important;
+}
+/* Make axes more readable */
+.axis text {
+  fill: #cccccc;  /* Brighter than #888 for better contrast */
+  font-size: 11px;
+}
+
+.axis path,
+.axis line {
+  stroke: #666666;  /* Better contrast against dark background */
+}
+
+.x.axis text {
+  transform: rotate(-45deg);
+  text-anchor: end;
+}
